@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>verstak v2 — colour, type, CLI</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</head>
+<body>
+<div style="width: 1440px; height: 960px; box-sizing: border-box; background: #24211D; color: #E7E1D4; font-family: Archivo, system-ui, sans-serif; padding: 64px 72px; display: flex; flex-direction: column; gap: 36px">
+  <div style="display: flex; align-items: baseline; gap: 24px">
+    <h2 style="margin: 0; font-weight: 800; font-stretch: 115%; font-size: 44px; letter-spacing: -0.03em">Colour, type, CLI</h2>
+    <span style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #A8A196">warm neutrals · one marking colour · red only for errors</span>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 12px">
+    <div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 96px; border-radius: 12px; background: #F4F0E8"></div><span style="font-size: 14px; font-weight: 600">Paper</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #A8A196">#F4F0E8 light ground</span></div>
+    <div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 96px; border-radius: 12px; background: #E7E1D4"></div><span style="font-size: 14px; font-weight: 600">Bone</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #A8A196">#E7E1D4 block on dark</span></div>
+    <div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 96px; border-radius: 12px; background: #24211D; box-shadow: inset 0 0 0 1px #4A453E"></div><span style="font-size: 14px; font-weight: 600">Graphite</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #A8A196">#24211D dark ground</span></div>
+    <div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 96px; border-radius: 12px; background: #0F0E0C; box-shadow: inset 0 0 0 1px #4A453E"></div><span style="font-size: 14px; font-weight: 600">Ink</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #A8A196">#0F0E0C terminal</span></div>
+    <div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 96px; border-radius: 12px; background: #F2C230"></div><span style="font-size: 14px; font-weight: 600">Marking yellow</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #A8A196">#F2C230 the tail, native</span></div>
+    <div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 96px; border-radius: 12px; background: #A57605"></div><span style="font-size: 14px; font-weight: 600">Ochre</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #A8A196">#A57605 the tail on light</span></div>
+    <div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 96px; border-radius: 12px; background: #3346D3"></div><span style="font-size: 14px; font-weight: 600">Ultramarine</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #A8A196">#3346D3 links, worker</span></div>
+    <div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 96px; border-radius: 12px; background: #D9402B"></div><span style="font-size: 14px; font-weight: 600">Signal red</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #A8A196">#D9402B errors only</span></div>
+  </div>
+
+  <div style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap; font-family: 'IBM Plex Mono', monospace; font-size: 14px">
+    <span style="color: #A8A196; margin-right: 8px">engines in CLI and dashboards:</span>
+    <span style="padding: 6px 12px; border-radius: 8px; background: #2F2B26; color: #F2C230">● native</span>
+    <span style="padding: 6px 12px; border-radius: 8px; background: #2F2B26; color: #7484F5">● worker</span>
+    <span style="padding: 6px 12px; border-radius: 8px; background: #2F2B26; color: #8FAF7A">● process</span>
+    <span style="padding: 6px 12px; border-radius: 8px; background: #2F2B26; color: #7FA3C8">● remote</span>
+    <span style="padding: 6px 12px; border-radius: 8px; background: #2F2B26; color: #A8A196">● gradle</span>
+    <span style="padding: 6px 12px; border-radius: 8px; background: #2F2B26; color: #E0533F">● error</span>
+    <span style="color: #A8A196; margin-left: 8px">remote is no longer red: red now means an error, nothing else</span>
+  </div>
+
+  <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px">
+    <div style="background: #2F2B26; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+      <span style="font-weight: 800; font-stretch: 118%; font-size: 64px; line-height: 0.9; letter-spacing: -0.04em">verstak</span>
+      <span style="font-size: 14px; color: #A8A196">Archivo 800, width 118 · wordmark, always lowercase</span>
+      <span style="font-size: 17px; line-height: 1.5">Archivo 400 for text: plain words, short steps. Install. Check. Build. Undo.</span>
+      <span style="font-family: 'IBM Plex Mono', monospace; font-size: 15px; color: #E7E1D4">IBM Plex Mono · commands, codes, ВЕРСТАК</span>
+    </div>
+    <div style="background: #0F0E0C; border-radius: 18px; padding: 24px 26px; font-family: 'IBM Plex Mono', monospace; font-size: 14px; line-height: 1.75; white-space: pre; display: flex; flex-direction: column">
+      <span style="color: #A8A196">colour</span>
+      <span><span style="color: #F2C230">$</span> verstak build :app:assembleDebug</span>
+      <span>  <span style="color: #A8A196">plan  </span>  reused</span>
+      <span>  <span style="color: #F2C230">native</span>  dex · merge res · package</span>
+      <span>  <span style="color: #7484F5">worker</span>  kotlinc (warm)</span>
+      <span>  <span style="color: #A8A196">gradle</span>  kapt</span>
+      <span>  <span style="color: #F2C230">parity</span>  byte-equal to stock</span>
+      <span style="color: #F2C230">BUILD SUCCESSFUL</span>
+    </div>
+    <div style="background: #0F0E0C; border-radius: 18px; padding: 24px 26px; font-family: 'IBM Plex Mono', monospace; font-size: 14px; line-height: 1.75; white-space: pre; display: flex; flex-direction: column; color: #E7E1D4">
+      <span style="color: #A8A196">NO_COLOR=1</span>
+      <span>$ verstak settle --bogus</span>
+      <span>error[VS-U0003]: Unknown command-line</span>
+      <span>  option '--bogus'.</span>
+      <span>  = fix: verstak help settle</span>
+      <span> </span>
+      <span>[native] dex · [gradle] kapt</span>
+      <span>colour only repeats the words</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>
